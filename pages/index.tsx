@@ -33,7 +33,7 @@ export default function Home() {
         I am on the 2026–2027 job market.
         {/* 首页主要入口，标签比其他地方略大一号 */}
         <Tag
-          href="https://cloud.tsinghua.edu.cn/f/ff215f70ddde45809210/"
+          href="https://cloud.tsinghua.edu.cn/f/33f48eb9fd7d4cda9f40/"
           className="!ml-2 !px-3 !text-sm !leading-6"
         >
           Research Statement
