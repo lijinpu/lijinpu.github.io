@@ -44,3 +44,6 @@ next-env.d.ts
 
 #contentlayer
 .contentlayer
+
+# stata-mcp
+/.statamcp/
