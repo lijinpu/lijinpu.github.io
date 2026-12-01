@@ -97,7 +97,6 @@ export default function Research() {
         </li>
         <li>
           Who Gains from AI Waves? Standard-Setting Networks and Firm Markups (with Feng Dong, Haoning Sun, and Guang Yang).
-          <Status>Under Review</Status>
         </li>
       </ul>
 
