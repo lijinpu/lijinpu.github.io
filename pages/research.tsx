@@ -45,6 +45,9 @@ export default function Research() {
       <h3>In English<span className="zh">英文发表</span></h3>
       <ul>
         <li>
+          Dong, F., <b>Li, J.</b>*, & Sun, H. (forthcoming). Macroeconomics of Artificial Intelligence: A Review and Agenda. <i>Fundamental Research</i>.
+        </li>
+        <li>
           Dong, F., <b>Li, J.</b>*, Sun, H., & Wang, S. (2025). Dynamic Efficiency Redux: Evidence from China. <i>China & World Economy</i>, 33(05), 196-222.
         </li>
         <li>
@@ -61,10 +64,6 @@ export default function Research() {
           When Valuations Misallocate: A Macro-Finance Model in the Data Economy (with Feng Dong).
           <Status tone="rr">R&R</Status>
           <Tag href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4790765">SSRN</Tag>
-        </li>
-        <li>
-          Macroeconomics of Artificial Intelligence: A Review and Agenda (with Feng Dong and Haoning Sun). <i>Fundamental Research</i>, forthcoming.
-          <Status tone="accepted">Accepted</Status>
         </li>
         <li>
           Big Push Toward Big Data (with Feng Dong and Haoning Sun).
@@ -92,7 +91,6 @@ export default function Research() {
         </li>
         <li>
           The Supply of Patience: Population Growth and Bubble Capacity (with Yi Dong, Dongzhou Mei, and Zhenyang Xu).
-          <Status>Under Review</Status>
           <Tag href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7601580">SSRN</Tag>
         </li>
         <li>
