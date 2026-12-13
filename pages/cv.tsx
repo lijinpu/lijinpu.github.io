@@ -74,7 +74,8 @@ export default function CV({ lastUpdateISO }: InferGetStaticPropsType<typeof get
       <h3>In English<span className="zh">英文发表</span></h3>
       <ul>
         <li>
-          Dong, F., <b>Li, J.</b>*, & Sun, H. (forthcoming). Macroeconomics of Artificial Intelligence: A Review and Agenda. <i>Fundamental Research</i>.
+          Dong, F., <b>Li, J.</b>*, & Sun, H. (2026). Macroeconomics of Artificial Intelligence: A Review and Agenda. <i>Fundamental Research</i>. Published Online.
+          <Tag href="https://doi.org/10.1016/j.fmre.2026.11.015">DOI</Tag>
         </li>
         <li>
           Dong, F., <b>Li, J.</b>*, Sun, H., & Wang, S. (2025). Dynamic Efficiency Redux: Evidence from China. <i>China & World Economy</i>, 33(05), 196-222.
