@@ -90,13 +90,6 @@ export default function Research() {
           <Status>Under Review</Status>
           <Tag href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7587218">SSRN</Tag>
         </li>
-        <li>
-          The Supply of Patience: Population Growth and Bubble Capacity (with Yi Dong, Dongzhou Mei, and Zhenyang Xu).
-          <Tag href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7601580">SSRN</Tag>
-        </li>
-        <li>
-          Who Gains from AI Waves? Standard-Setting Networks and Firm Markups (with Feng Dong, Haoning Sun, and Guang Yang).
-        </li>
       </ul>
 
       <h2>Books & Book Chapters<span className="zh">专著及书目章节</span></h2>
