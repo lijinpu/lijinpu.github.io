@@ -28,7 +28,7 @@ export default function PersonalPage() {
           title="Go (Weiqi)"
           description={
             <>
-              I&apos;m an amateur Go player. I started learning Go at age 7 and reached an amateur 5-dan level. I also participated in the National Professional Dan Qualification Tournament. In 2017, I was lucky enough to place 5th in Tsinghua University&apos;s Go competition.
+              I learned Go when I was seven and have been playing on and off ever since. I&apos;m an amateur 5-dan, though these days I play mostly for fun. If you play too, at any level, I&apos;d love to have a game.
             </>
           }
         />
